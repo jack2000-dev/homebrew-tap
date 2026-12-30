@@ -1,8 +1,8 @@
 cask "open-dev-tools" do
   arch arm: "arm64"
 
-  version "1.0.0"
-  sha256 "560fdac7b7b9edc6d0a42a73dec4a4fa8e989cb2a628ac1319098c6b0eb2004a"
+  version "1.0.1"
+  sha256 "d721b3ec2e167dc66a1600a8d97865309bff7cc869d06b1a4f1f64bd7b9457aa"
 
   url "https://github.com/jack2000-dev/open-dev-tools/releases/download/v#{version}/OpenDevTools-#{version}-#{arch}.dmg"
   name "Open Dev Tools"
@@ -20,7 +20,9 @@ cask "open-dev-tools" do
   ]
 
   caveats <<~EOS
-    If macOS Gatekeeper blocks the unsigned open-source build on first launch, run:
-      xattr -dr com.apple.quarantine /Applications/OpenDevTools.app
+    Open Dev Tools is an unsigned open-source build (no paid Apple Developer ID).
+    If macOS Gatekeeper blocks it on first launch:
+      1. Open System Settings -> Privacy & Security -> Security -> click "Open Anyway"
+      2. Or run: xattr -dr com.apple.quarantine /Applications/OpenDevTools.app
   EOS
 end
