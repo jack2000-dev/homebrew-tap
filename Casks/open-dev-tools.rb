@@ -2,7 +2,7 @@ cask "open-dev-tools" do
   arch arm: "arm64"
 
   version "1.1.0"
-  sha256 "9f9c361067876ae1038428f6ec7b54db97403a9e7e964f3119f90117fc58fc76"
+  sha256 "a2cf21091ecc177d58a028bd0213d018221ee0bdb0721728f3df32bd3ca44e98"
 
   url "https://github.com/jack2000-dev/open-dev-tools/releases/download/v#{version}/OpenDevTools-#{version}-#{arch}.dmg"
   name "Open Dev Tools"
